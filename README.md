@@ -59,7 +59,7 @@ I build **Python backends**, **distributed systems**, and **LLM evaluation** too
 | | Event | Project |
 |:-:|---|---|
 | 🥇 | **Monad Blitz Berlin 2026** · 1st Place · CIC Berlin | **Streaker**: a habit-staking dApp on Monad testnet. Transactions started working 12 minutes before the deadline. · [Demo](https://dracarys-monad.vercel.app) |
-| 🥈 | **NASA International Space Apps Challenge 2026** · 2nd Place (local) · Global Judging nominee | **FireChronos**: 25 years of European fire activity from NASA MODIS + VIIRS satellite data, with a validated sensor correction. · [Repo](https://github.com/AbuBakerAttique/Nasa-Hackaton-2026) · [Demo](https://nasa-hackaton-2026.vercel.app) |
+| 🥈 | **NASA International Space Apps Challenge 2026** · 2nd Place (local) · Global Judging nominee | **FireChronos**: 25 years of European fire activity from NASA MODIS + VIIRS satellite data, with a validated sensor correction (held-out 2022–2025: MAE **18.2** vs 37.6 raw, R² **0.943** vs 0.497). · [Repo](https://github.com/AbuBakerAttique/Nasa-Hackaton-2026) · [Demo](https://nasa-hackaton-2026.vercel.app) |
 
 <!-- ============ PROJECTS ============ -->
 ## 🚀 Featured Projects
@@ -74,11 +74,28 @@ A statistically grounded evaluation harness for tool-using LLM agents. It runs a
 
 - 📊 Paired, scenario-level **bootstrap** (2,000 resamples) with non-inferiority margins and required-sample-size estimates
 - 🧮 Multi-tier scoring: deterministic checks, rule-based **policy violations**, and an **LLM-as-judge** calibrated with Cohen's kappa
-- 🛡️ 60 YAML scenarios in 5 categories, including **prompt injection** and refund-policy edge cases
+- 🛡️ 70 YAML scenarios in 5 categories, including **prompt injection** and refund-policy edge cases
+- 🔬 First real-model run (Gemini 3.5 vs 3.1 Flash Lite, 70 scenarios × 3 runs): **INCONCLUSIVE** at 69.5% vs 71.4% pass rate, and it caught **two candidate regressions** in booking lookup and refund tiers
 - ✅ CI exit codes gate model swaps · 100+ offline tests, no API keys needed
 
 `Python` `LiteLLM` `Typer` `SQLite` `pytest` `GitHub Actions`
 &nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/SwapCheck)
+
+</details>
+
+<details>
+<summary><b>🧯 AgentMeter: A budget circuit breaker for AI agents</b></summary>
+<br>
+
+A drop-in, **OpenAI-compatible proxy** that gives every agent run its own budget and refuses the call that would overspend it, before that call reaches the model.
+
+- 💸 **Per-run budgets** nested inside daily agent and monthly team budgets
+- ⚛️ Each call atomically **reserves its worst-case cost** in Redis (Lua) and settles with real usage, verified by a **100-request concurrency test across 2 replicas**
+- 🔁 **Loop detection** trips the breaker on repeated requests, repeated tool calls or a step cap
+- 🔔 One-shot **50 / 75 / 90%** alerts through Redis Streams and webhooks · Prometheus metrics · per-run spend report
+
+`Python` `FastAPI` `Redis` `Lua` `tiktoken` `Prometheus` `Docker` `LangGraph`
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/agentmeter)
 
 </details>
 
@@ -107,6 +124,8 @@ A voice agent for customer support that answers from a knowledge base and books 
 - 🧠 Multi-node **LangGraph** graph: intent classification, RAG retrieval, response generation, booking extraction
 - 🎤 Deepgram speech-to-text · swappable TTS (Edge / ElevenLabs / OpenAI) and LLM providers (Groq / Claude / OpenAI / Gemini)
 - 🔌 REST + WebSocket API · persistent conversation memory · email notifications on booking
+- 📈 Measured: intent accuracy **81% → 100%**, multi-turn checks **77% → 100%**, 4 parallel chats **4.0–6.5× → 1.6×** the time of one, audio starts **27–75 ms** after the first chunk instead of 0.4–0.6 s
+- ✅ 221 offline tests (fake LLMs, no API keys)
 
 `Python` `LangGraph` `FastAPI` `Deepgram` `ChromaDB` `WebSockets`
 &nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/voice-agent)
