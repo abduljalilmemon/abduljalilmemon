@@ -89,6 +89,17 @@ A statistically grounded evaluation harness for tool-using LLM agents. It runs a
 
 A drop-in, **OpenAI-compatible proxy** that gives every agent run its own budget and refuses the call that would overspend it, before that call reaches the model.
 
+```mermaid
+flowchart LR
+    A["🤖 Agent<br/>(any OpenAI client)"] -->|"X-AM-Run-Id<br/>X-AM-Run-Budget"| B{"Breaker open?<br/>Loop or step cap?"}
+    B -- "yes" --> X["⛔ Refused<br/>never reaches the model"]
+    B -- "no" --> C{"Atomic reserve<br/>of worst-case cost<br/>run ⊂ agent ⊂ team"}
+    C -- "over budget" --> X
+    C -- "reserved" --> D["☁️ LLM provider"]
+    D --> E["Settle real usage<br/>release reservation"]
+    E --> F["🔔 50/75/90% alerts<br/>📈 Prometheus metrics"]
+```
+
 - 💸 **Per-run budgets** nested inside daily agent and monthly team budgets
 - ⚛️ Each call atomically **reserves its worst-case cost** in Redis (Lua) and settles with real usage, verified by a **100-request concurrency test across 2 replicas**
 - 🔁 **Loop detection** trips the breaker on repeated requests, repeated tool calls or a step cap
@@ -105,6 +116,8 @@ A drop-in, **OpenAI-compatible proxy** that gives every agent run its own budget
 
 A real-time research platform where **humans and LLM agents** chat and vote together in blind group-decision sessions. Participants must not be able to tell who is human.
 
+<img src="https://raw.githubusercontent.com/abduljalilmemon/human-ai-group-decision/main/docs/demo.gif" alt="Demo of the Human-AI Group Decision platform" width="100%" />
+
 - ⏱️ Server-authoritative phase state machine with asyncio timers and reconnect replay
 - 🙈 Blind condition enforced by an allow-listed payload layer, so participant type never reaches the client
 - 🤖 Human-like AI agents (typing delays, reply probabilities, output filter) with Anthropic → Gemini → scripted fallback
@@ -120,6 +133,8 @@ A real-time research platform where **humans and LLM agents** chat and vote toge
 <br>
 
 A voice agent for customer support that answers from a knowledge base and books appointments in natural conversation.
+
+<img src="https://raw.githubusercontent.com/abduljalilmemon/voice-agent/main/docs/demo.gif" alt="Demo: two questions by text, then booking an appointment by voice" width="100%" />
 
 - 🧠 Multi-node **LangGraph** graph: intent classification, RAG retrieval, response generation, booking extraction
 - 🎤 Deepgram speech-to-text · swappable TTS (Edge / ElevenLabs / OpenAI) and LLM providers (Groq / Claude / OpenAI / Gemini)
@@ -206,7 +221,7 @@ A clinician-led virtual care platform with branching symptom questionnaires, a b
   <img height="165" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/cards/1-repos-per-language.svg" alt="Repos per language" />
 </p>
 
-<!-- Stats cards, snake and Pac-Man: generated daily by .github/workflows/profile-images.yml -->
+<!-- Stats cards and Pac-Man: generated daily by .github/workflows/profile-images.yml -->
 <p align="center">
   <img width="95%" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/cards/0-profile-details.svg" alt="Contribution graph and profile details" />
 </p>
@@ -216,16 +231,16 @@ A clinician-led virtual care platform with branching symptom questionnaires, a b
   <img height="165" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/cards/4-productive-time.svg" alt="Productive time" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
 <!-- ============ FUN ============ -->
 ## 🎮 Just for Fun
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/3d/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/3d/profile-green-animate.svg" />
+    <img alt="3D contribution skyline" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/3d/profile-night-rainbow.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -233,10 +248,6 @@ A clinician-led virtual care platform with branching symptom questionnaires, a b
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/pacman-contribution-graph.svg" />
     <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/pacman-contribution-graph-dark.svg" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?bgColor=%231a1b27&textColor=%23a9b1d6&aColor=%237aa2f7&borderColor=%231a1b27" alt="A random dev joke, new on every visit" />
 </p>
 
 <!-- ============ FOOTER ============ -->
