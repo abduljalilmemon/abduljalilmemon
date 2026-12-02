@@ -235,11 +235,7 @@ A clinician-led virtual care platform with branching symptom questionnaires, a b
 ## 🎮 Just for Fun
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/3d/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/3d/profile-green-animate.svg" />
-    <img alt="3D contribution skyline" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/3d/profile-night-rainbow.svg" />
-  </picture>
+  <img alt="Contributions by season" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/3d/profile-season-animate.svg" />
 </p>
 
 <p align="center">
