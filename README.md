@@ -19,7 +19,7 @@
 <!-- ============ ABOUT ============ -->
 ## 💡 About Me
 
-<img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=abduljalilmemon&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true" alt="GitHub stats" />
+<img align="right" width="380" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/cards/3-stats.svg" alt="GitHub stats" />
 
 I'm a software engineer pursuing an **M.Sc. in Artificial Intelligence** at **BTU Cottbus-Senftenberg** 🇩🇪.
 I build **Python backends**, **distributed systems**, and **LLM evaluation** tooling, from search infrastructure that runs 50x faster to evaluation harnesses that decide whether an AI agent can safely switch to a cheaper model.
@@ -203,20 +203,40 @@ A clinician-led virtual care platform with branching symptom questionnaires, a b
 
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=abduljalilmemon&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abduljalilmemon&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
+  <img height="165" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/cards/1-repos-per-language.svg" alt="Repos per language" />
+</p>
+
+<!-- Stats cards, snake and Pac-Man: generated daily by .github/workflows/profile-images.yml -->
+<p align="center">
+  <img width="95%" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/cards/0-profile-details.svg" alt="Contribution graph and profile details" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=abduljalilmemon&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Contribution graph" />
+  <img height="165" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/cards/2-most-commit-language.svg" alt="Most commit language" />
+  <img height="165" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/cards/4-productive-time.svg" alt="Productive time" />
 </p>
 
-<!-- Snake animation: generated daily by .github/workflows/snake.yml -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/github-snake.svg" />
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/github-snake-dark.svg" />
   </picture>
+</p>
+
+<!-- ============ FUN ============ -->
+## 🎮 Just for Fun
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/abduljalilmemon/abduljalilmemon/output/pacman-contribution-graph-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?bgColor=%231a1b27&textColor=%23a9b1d6&aColor=%237aa2f7&borderColor=%231a1b27" alt="A random dev joke, new on every visit" />
 </p>
 
 <!-- ============ FOOTER ============ -->
