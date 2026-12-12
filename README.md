@@ -166,6 +166,20 @@ A clinician-led virtual care platform with branching symptom questionnaires, a b
 <!-- ============ EXPERIENCE ============ -->
 ## 💼 Experience
 
+```mermaid
+timeline
+    title Career timeline
+    2017 : 🎓 B.Sc. Computer Science starts, FAST-NUCES Islamabad
+    2021 : 🎓 B.Sc. graduation
+         : ⚙️ Software Engineer, TechnoGenics, Lahore
+    2024 : 🛡️ Senior Software Engineer, TechnoGenics, leading 6 developers
+         : 🧪 Python Developer (LLM Evaluation), Turing, remote
+    2026 : 🤖 M.Sc. Artificial Intelligence starts, BTU Cottbus
+         : 🥇 1st place, Monad Blitz Berlin
+         : 🥈 2nd place, NASA Space Apps
+    2028 : 🎓 M.Sc. graduation, open to full-time roles
+```
+
 <details>
 <summary><b>🧪 Python Developer (LLM Evaluation) · Turing</b> · <i>Nov 2024 – Apr 2026 · Remote</i></summary>
 <br>
