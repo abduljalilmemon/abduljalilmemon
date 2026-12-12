@@ -28,8 +28,9 @@ I build **Python backends**, **distributed systems**, and **LLM evaluation** too
 - 🧪 LLM evaluation, SFT and RLHF workflows at **Turing**
 - 🏆 **1st place**, Monad Blitz Berlin 2026 · 🥈 **2nd place + Global Judging nominee**, NASA Space Apps 2026
 - 🎓 B.Sc. Computer Science, FAST-NUCES
-- 🗣️ English (fluent) · German (A1, learning)
-- 🔭 Open to **Werkstudent** and **full-time** roles in AI and backend engineering
+- 🗣️ English (fluent) · German (A2, learning)
+- 🔭 Open to **Werkstudent**, **internship** and **full-time (from 2028)** roles in AI and backend engineering · **available now**
+- 📍 Cottbus · Berlin · Dresden · remote, anywhere in Germany · [**Download my CV →**](https://abduljalilmemon.github.io/cv.pdf)
 
 <br clear="right" />
 
@@ -59,7 +60,7 @@ I build **Python backends**, **distributed systems**, and **LLM evaluation** too
 | | Event | Project |
 |:-:|---|---|
 | 🥇 | **Monad Blitz Berlin 2026** · 1st Place · CIC Berlin | **Streaker**: a habit-staking dApp on Monad testnet. Transactions started working 12 minutes before the deadline. · [Demo](https://dracarys-monad.vercel.app) |
-| 🥈 | **NASA International Space Apps Challenge 2026** · 2nd Place (local) · Global Judging nominee | **FireChronos**: 25 years of European fire activity from NASA MODIS + VIIRS satellite data, with a validated sensor correction (held-out 2022–2025: MAE **18.2** vs 37.6 raw, R² **0.943** vs 0.497). · [Repo](https://github.com/AbuBakerAttique/Nasa-Hackaton-2026) · [Demo](https://nasa-hackaton-2026.vercel.app) |
+| 🥈 | **NASA International Space Apps Challenge 2026** · 2nd Place (local) · Global Judging nominee | **FireChronos**: 25 years of European fire activity from NASA MODIS + VIIRS satellite data, with a validated sensor correction (held-out 2022–2025: MAE **18.2** vs 37.6 raw, R² **0.943** vs 0.497). · [Repo](https://github.com/AbuBakerAttique/Nasa-Hackaton-2026) · [Demo](https://nasa-hackaton-2026.vercel.app) · [Case study](https://abduljalilmemon.github.io/work/firechronos/) |
 
 <!-- ============ PROJECTS ============ -->
 ## 🚀 Featured Projects
@@ -70,16 +71,18 @@ I build **Python backends**, **distributed systems**, and **LLM evaluation** too
 <summary><b>⚖️ SwapCheck: Is it safe to swap your agent's model?</b></summary>
 <br>
 
-A statistically grounded evaluation harness for tool-using LLM agents. It runs a **baseline vs. candidate** model across a scenario suite and returns a **SHIP / HOLD / INCONCLUSIVE** verdict.
+A statistically grounded evaluation harness for tool-using LLM agents. It runs a **baseline vs. candidate** setup (a different model, prompt or config) across a scenario suite and returns a **SHIP / HOLD / INCONCLUSIVE** verdict.
 
+- 🏆 **Fixed an agent without changing the model:** turning on thinking plus two prompt rules lifted Gemini 3.5 Flash Lite from **80.8% → 99.2%** on 125 conversations, a **SHIP** with a likely gain of +12 to +26 points
+- 🛑 Caught what averages hide: thinking alone scored 90% but tried to re-refund an already refunded booking (**HOLD**), and a prompt fix for one prompt-injection test broke two others (not adopted)
+- 🔬 Model swap test (Gemini 3.5 vs 3.1 Flash Lite): **INCONCLUSIVE** at 72.4% vs 74.3%, with two specific regressions in the older model
 - 📊 Paired, scenario-level **bootstrap** (2,000 resamples) with non-inferiority margins and required-sample-size estimates
 - 🧮 Multi-tier scoring: deterministic checks, rule-based **policy violations**, and an **LLM-as-judge** calibrated with Cohen's kappa
-- 🛡️ 70 YAML scenarios in 5 categories, including **prompt injection** and refund-policy edge cases
-- 🔬 First real-model run (Gemini 3.5 vs 3.1 Flash Lite, 70 scenarios × 3 runs): **INCONCLUSIVE** at 69.5% vs 71.4% pass rate, and it caught **two candidate regressions** in booking lookup and refund tiers
-- ✅ CI exit codes gate model swaps · 100+ offline tests, no API keys needed
+- 🛡️ 125 YAML scenarios in 5 groups of 25, including **prompt injection** and refund-policy edge cases
+- ✅ CI exit codes gate model swaps · 125+ offline checks, no API keys needed
 
 `Python` `LiteLLM` `Typer` `SQLite` `pytest` `GitHub Actions`
-&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/SwapCheck)
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/SwapCheck) · [**Case study →**](https://abduljalilmemon.github.io/work/swapcheck/)
 
 </details>
 
@@ -101,9 +104,10 @@ flowchart LR
 ```
 
 - 💸 **Per-run budgets** nested inside daily agent and monthly team budgets
-- ⚛️ Each call atomically **reserves its worst-case cost** in Redis (Lua) and settles with real usage, verified by a **100-request concurrency test across 2 replicas**
-- 🔁 **Loop detection** trips the breaker on repeated requests, repeated tool calls or a step cap
-- 🔔 One-shot **50 / 75 / 90%** alerts through Redis Streams and webhooks · Prometheus metrics · per-run spend report
+- ⚛️ Each call atomically **reserves its worst-case cost** in Redis (Lua) and settles with real usage, so budgets hold under parallel calls across several proxy replicas
+- 🔁 **Loop detection** trips the breaker on repeated requests, repeated tool calls or a step cap; after an optional cooldown it goes **half-open** and lets one test call through
+- 🔔 One-shot **50 / 75 / 90%** alerts to Slack or any webhook · Prometheus metrics · per-run spend report
+- ✅ All milestones (M0–M6) built and tested against a fake model, no real API calls
 
 `Python` `FastAPI` `Redis` `Lua` `tiktoken` `Prometheus` `Docker` `LangGraph`
 &nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/agentmeter)
@@ -132,18 +136,19 @@ A real-time research platform where **humans and LLM agents** chat and vote toge
 <summary><b>🎙️ Real-Time Voice AI Agent</b></summary>
 <br>
 
-A voice agent for customer support that answers from a knowledge base and books appointments in natural conversation.
+A voice agent for customer support that answers from a knowledge base and books, moves and cancels appointments in natural conversation.
 
 <img src="https://raw.githubusercontent.com/abduljalilmemon/voice-agent/main/docs/demo.gif" alt="Demo: two questions by text, then booking an appointment by voice" width="100%" />
 
 - 🧠 Multi-node **LangGraph** graph: intent classification, RAG retrieval, response generation, booking extraction
 - 🎤 Deepgram speech-to-text · swappable TTS (Edge / ElevenLabs / OpenAI) and LLM providers (Groq / Claude / OpenAI / Gemini)
+- 🔐 Move or cancel a booking by voice or text ("move it to 3pm"); another conversation's booking needs its number **and** matching phone, and three failed lookups hand the caller to the clinic
 - 🔌 REST + WebSocket API · persistent conversation memory · email notifications on booking
 - 📈 Measured: intent accuracy **81% → 100%**, multi-turn checks **77% → 100%**, 4 parallel chats **4.0–6.5× → 1.6×** the time of one, audio starts **27–75 ms** after the first chunk instead of 0.4–0.6 s
-- ✅ 221 offline tests (fake LLMs, no API keys)
+- ✅ 275 offline tests (fake LLMs, a frozen clock, no API keys)
 
 `Python` `LangGraph` `FastAPI` `Deepgram` `ChromaDB` `WebSockets`
-&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/voice-agent)
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/voice-agent) · [**Case study →**](https://abduljalilmemon.github.io/work/voice-agent/)
 
 </details>
 

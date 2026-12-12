@@ -1,5 +1,5 @@
 # Builds every image the profile README shows and pushes them to the "output" branch:
-# a Pac-Man game on the contribution grid, a 3D contribution skyline and the stats cards.
+# a Pac-Man game on the contribution grid and the stats cards.
 # The README loads them from raw.githubusercontent.com, so it doesn't depend on free hosted widget services.
 name: Generate profile images
 
@@ -41,17 +41,10 @@ jobs:
           ANIMATION: fade
           AUTO_PUSH: false
 
-      - name: Generate 3D contribution skyline
-        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Collect cards and skyline
+      - name: Collect summary cards
         run: |
-          mkdir -p dist/cards dist/3d
+          mkdir -p dist/cards
           cp profile-summary-card-output/tokyonight/*.svg dist/cards/
-          cp profile-3d-contrib/*.svg dist/3d/
 
       - name: List generated files
         run: ls -lR dist
