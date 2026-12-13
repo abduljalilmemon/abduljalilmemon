@@ -28,12 +28,16 @@ jobs:
         uses: abozanona/pacman-contribution-graph@v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.PROFILE_PAT || secrets.GITHUB_TOKEN }}
           games: pacman
 
+      # PROFILE_PAT is a personal access token stored as a repository secret, so the
+      # cards and the Pac-Man grid can count private contributions. Without it, the
+      # workflow falls back to the built-in token and counts public activity only.
       - name: Generate profile summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_PAT || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           NAME: Abdul Jalil      # title on the profile-details card (default "login (name)" gets cut off)
