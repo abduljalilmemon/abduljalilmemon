@@ -36,6 +36,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+          NAME: Abdul Jalil      # title on the profile-details card (default "login (name)" gets cut off)
           THEME: tokyonight
           TIME_ZONE: Europe/Berlin
           ANIMATION: fade
