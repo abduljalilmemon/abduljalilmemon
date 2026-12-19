@@ -113,7 +113,7 @@ flowchart LR
 - ✅ All milestones (M0–M6) built and tested against a fake model, no real API calls
 
 `Python` `FastAPI` `Redis` `Lua` `tiktoken` `Prometheus` `Docker` `LangGraph`
-&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/agentmeter)
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/agentmeter) · [**Case study →**](https://abduljalilmemon.github.io/work/agentmeter/)
 
 </details>
 
@@ -131,7 +131,7 @@ A real-time research platform where **humans and LLM agents** chat and vote toge
 - 🐳 One command to run: `docker compose up --build`
 
 `FastAPI` `WebSockets` `React` `TypeScript` `Tailwind` `PostgreSQL` `Docker`
-&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/human-ai-group-decision)
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/human-ai-group-decision) · [**Case study →**](https://abduljalilmemon.github.io/work/human-ai-group-decision/)
 
 </details>
 
