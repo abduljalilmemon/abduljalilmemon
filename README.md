@@ -108,6 +108,8 @@ flowchart LR
 - ⚛️ Each call atomically **reserves its worst-case cost** in Redis (Lua) and settles with real usage, so budgets hold under parallel calls across several proxy replicas
 - 🔁 **Loop detection** trips the breaker on repeated requests, repeated tool calls or a step cap; after an optional cooldown it goes **half-open** and lets one test call through
 - 🔔 One-shot **50 / 75 / 90%** alerts to Slack or any webhook · Prometheus metrics · per-run spend report
+- 🖥️ **Admin console**: spend against each agent and team budget, recent runs, stopped agents with a reset button, and an **audit trail** of who reset what; read-only tokens can look but not reset
+- 🧾 A call cut off by a crash is still charged its worst-case cost, and costs that can't be saved while Redis is down are kept on disk across restarts
 - ✅ All milestones (M0–M6) built and tested against a fake model, no real API calls
 
 `Python` `FastAPI` `Redis` `Lua` `tiktoken` `Prometheus` `Docker` `LangGraph`
