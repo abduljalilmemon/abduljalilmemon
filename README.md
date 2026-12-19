@@ -145,10 +145,10 @@ A voice agent for customer support that answers from a knowledge base and books,
 
 - 🧠 Multi-node **LangGraph** graph: intent classification, RAG retrieval, response generation, booking extraction
 - 🎤 Deepgram speech-to-text · swappable TTS (Edge / ElevenLabs / OpenAI) and LLM providers (Groq / Claude / OpenAI / Gemini)
-- 🔐 Move or cancel a booking by voice or text ("move it to 3pm"); another conversation's booking needs its number **and** matching phone, and three failed lookups hand the caller to the clinic
+- 🔐 Move or cancel a booking by voice or text ("move it to 3pm"); another conversation's booking needs its number **and** matching phone, and three failed lookups hand the caller to the clinic. Before cancelling, it reads the booking back and waits for a yes, so a misheard "cancel" can't cancel anything
 - 🔌 REST + WebSocket API · persistent conversation memory · email notifications on booking
 - 📈 Measured: intent accuracy **81% → 100%**, multi-turn checks **77% → 100%**, 4 parallel chats **4.0–6.5× → 1.6×** the time of one, audio starts **27–75 ms** after the first chunk instead of 0.4–0.6 s
-- ✅ 275 offline tests (fake LLMs, a frozen clock, no API keys)
+- ✅ 286 offline tests (fake LLMs, a frozen clock, no API keys)
 
 `Python` `LangGraph` `FastAPI` `Deepgram` `ChromaDB` `WebSockets`
 &nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/voice-agent) · [**Case study →**](https://abduljalilmemon.github.io/work/voice-agent/)
