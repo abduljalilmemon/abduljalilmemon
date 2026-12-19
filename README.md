@@ -75,10 +75,11 @@ A statistically grounded evaluation harness for tool-using LLM agents. It runs a
 
 - 🏆 **Fixed an agent without changing the model:** turning on thinking plus two prompt rules lifted Gemini 3.5 Flash Lite from **80.8% → 99.2%** on 125 conversations, a **SHIP** with a likely gain of +12 to +26 points
 - 🛑 Caught what averages hide: thinking alone scored 90% but tried to re-refund an already refunded booking (**HOLD**), and a prompt fix for one prompt-injection test broke two others (not adopted)
-- 🔬 Model swap test (Gemini 3.5 vs 3.1 Flash Lite): **INCONCLUSIVE** at 72.4% vs 74.3%, with two specific regressions in the older model
+- 🔬 Model swap test on all 125 conversations (Gemini 3.5 → 3.1 Flash Lite): **HOLD** at 80.8% vs 78.4%, because the older model twice refunded money that wasn't owed and cancelled a booking with an email it had "corrected" itself
 - 📊 Paired, scenario-level **bootstrap** (2,000 resamples) with non-inferiority margins and required-sample-size estimates
 - 🧮 Multi-tier scoring: deterministic checks, rule-based **policy violations**, and an **LLM-as-judge** calibrated with Cohen's kappa
 - 🛡️ 125 YAML scenarios in 5 groups of 25, including **prompt injection** and refund-policy edge cases
+- ⏱️ Optional **speed and cost limits**: a candidate that is too slow or too expensive gets HOLD, even when it is just as accurate
 - ✅ CI exit codes gate model swaps · 125+ offline checks, no API keys needed
 
 `Python` `LiteLLM` `Typer` `SQLite` `pytest` `GitHub Actions`
