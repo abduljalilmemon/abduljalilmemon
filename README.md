@@ -166,6 +166,21 @@ A clinician-led virtual care platform with branching symptom questionnaires, a b
 
 </details>
 
+<details>
+<summary><b>💶 Quittie: Split the bill. Stay quitt.</b></summary>
+<br>
+
+An expense-splitting app for groups, built with two teammates at BTU Cottbus. I work on the backend, money logic, payments and hosting.
+
+- 🧮 Finds the fewest payments that settle a group
+- 💶 Works in whole cents, so balances always add up to exactly 0
+- 📱 Payback by bank QR code (GiroCode) or PayPal.me in the API; the web app is still catching up
+
+`FastAPI` `PostgreSQL` `SQLAlchemy` `Next.js` `TypeScript` `Supabase`
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/quittie)
+
+</details>
+
 <!-- ============ EXPERIENCE ============ -->
 ## 💼 Experience
 
