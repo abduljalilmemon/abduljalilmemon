@@ -38,7 +38,7 @@ I build **Python backends**, **distributed systems**, and **LLM evaluation** too
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,ts,js,react,tailwind,postgres,mongodb,redis,elasticsearch,rabbitmq,kafka,gcp,docker,kubernetes,githubactions,linux,git&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,ts,js,react,nextjs,tailwind,postgres,supabase,mongodb,redis,elasticsearch,rabbitmq,kafka,gcp,docker,kubernetes,githubactions,linux,git&perline=11" alt="Tech stack" />
 </p>
 
 <p align="center">
