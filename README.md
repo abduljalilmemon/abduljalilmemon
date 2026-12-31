@@ -160,6 +160,24 @@ A voice agent for customer support that answers from a knowledge base and books,
 </details>
 
 <details>
+<summary><b>🍕 Quittie: Split the bill, stay quitt</b></summary>
+<br>
+
+A group expense splitter for Germany: add who paid what, and Quittie tells everyone how much to pay, and to whom. Pay back by scanning a bank **GiroCode** or with PayPal.me. A student project at BTU with a team of three; I own the **backend, money logic, payments and hosting**.
+
+- 💶 Money in **whole cents, never floats**: uneven splits hand out the leftover cents by a fixed rule, and tests check that every group's balances add up to exactly 0
+- 🔀 **Debt simplification** finds the fewest payments to settle a group (11 one-by-one payments → 3 in the README's example)
+- 📱 **GiroCode (EPC QR)** for SEPA bank transfers, read correctly by a real banking app, with bank-safe names and references
+- 🧾 Receipt scanning with the **Claude API** fills in an expense from a photo, with per-user and global daily limits to cap the AI cost
+- 🔐 Supabase Auth tokens checked by the backend · groups and invite links · settlements · account deletion · Sentry without personal data
+- 🌍 Runs at **€0** on free plans: FastAPI on Render and PostgreSQL on Neon, both in Frankfurt; Next.js web app on Vercel
+
+`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Supabase` `Next.js` `Claude API` `GitHub Actions`
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/quittie) · [**Web app →**](https://quittie.vercel.app)
+
+</details>
+
+<details>
 <summary><b>🏥 Curbside Health: Telehealth Platform</b></summary>
 <br>
 
