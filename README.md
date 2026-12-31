@@ -80,6 +80,7 @@ A statistically grounded evaluation harness for tool-using LLM agents. It runs a
 - 🧮 Multi-tier scoring: deterministic checks, rule-based **policy violations**, and an **LLM-as-judge** calibrated with Cohen's kappa
 - 🛡️ 125 YAML scenarios in 5 groups of 25, including **prompt injection** and refund-policy edge cases
 - ⏱️ Optional **speed and cost limits**: a candidate that is too slow or too expensive gets HOLD, even when it is just as accurate
+- 🗂️ `swapcheck runs` lists every saved run with its verdict; `--recompute` re-scores them all with today's rules and marks the verdicts that would change, with no API calls
 - ✅ CI exit codes gate model swaps · 170+ offline tests, no API keys needed
 
 `Python` `LiteLLM` `Typer` `SQLite` `pytest` `GitHub Actions`
