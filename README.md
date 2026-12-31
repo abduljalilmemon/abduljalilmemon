@@ -178,6 +178,25 @@ A group expense splitter for Germany: add who paid what, and Quittie tells every
 </details>
 
 <details>
+<summary><b>🎮 GameNight: A game night tracker for friends</b></summary>
+<br>
+
+One phone runs the night: it says whose turn it is, records the scores and keeps a live table for EA FC matches, board and card games. Built with [@AbuBakerAttique](https://github.com/AbuBakerAttique) and friends.
+
+<img src="https://raw.githubusercontent.com/AbuBakerAttique/Gamer-Track/main/docs/screenshots/desktop-tonight.jpg" alt="A live game night: who is playing now, why, who waits next, and tonight's results" width="100%" />
+
+- 🃏 Built **Chain Five**, an online board-and-card game for 2 to 12 players on their own phones: the database deals, keeps every hand secret and checks each move, with turn notifications and a time limit per turn
+- 📶 Results entered **offline** wait on the phone and are sent once it is back online
+- 📺 **TV mode** for the big screen, random and round-robin turns, and live updates on private realtime channels that only group members receive
+- 🖼️ Share cards drawn by the server from real results
+- ✅ CI runs lint, typecheck, tests, the build, database tests and browser smoke tests of every page on each pull request
+
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Realtime` `PWA` `Playwright`
+&nbsp;·&nbsp; [**Repo →**](https://github.com/AbuBakerAttique/Gamer-Track)
+
+</details>
+
+<details>
 <summary><b>🏥 Curbside Health: Telehealth Platform</b></summary>
 <br>
 
