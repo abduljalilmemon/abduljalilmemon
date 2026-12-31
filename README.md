@@ -107,13 +107,16 @@ flowchart LR
 - 💸 **Per-run budgets** nested inside daily agent and monthly team budgets
 - ⚛️ Each call atomically **reserves its worst-case cost** in Redis (Lua) and settles with real usage, so budgets hold under parallel calls across several proxy replicas
 - 🔁 **Loop detection** trips the breaker on repeated requests, repeated tool calls or a step cap; after an optional cooldown it goes **half-open** and lets one test call through
-- 🔔 One-shot **50 / 75 / 90%** alerts to Slack or any webhook · Prometheus metrics · per-run spend report
+- 🔒 `max_run_usd` caps what an agent can ask for in its own budget header, and `global_daily_usd` is one daily ceiling for every call
+- 🔔 One-shot **50 / 75 / 90%** alerts to Slack or any webhook, **signed** and retried, with dead letters you can replay · Prometheus metrics with example alert rules · per-run spend report
 - 🖥️ **Admin console**: spend against each agent and team budget, recent runs, stopped agents with a reset button, and an **audit trail** of who reset what; read-only tokens can look but not reset
 - 🧾 A call cut off by a crash is still charged its worst-case cost, and costs that can't be saved while Redis is down are kept on disk across restarts
-- ✅ All milestones (M0–M6) built and tested against a fake model, no real API calls
+- 💲 Ships with prices for 24 OpenAI and 7 Gemini models, checked against their price pages
+- 🚀 **v0.1.0 released** (MIT) with a Docker image, healthchecks and a guide to running it on a server behind HTTPS (Caddy + Let's Encrypt)
+- ✅ Tested against a fake model, no real API calls
 
 `Python` `FastAPI` `Redis` `Lua` `tiktoken` `Prometheus` `Docker` `LangGraph`
-&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/agentmeter) · [**Case study →**](https://abduljalilmemon.github.io/work/agentmeter/)
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/agentmeter) · [**Release →**](https://github.com/abduljalilmemon/agentmeter/releases/tag/v0.1.0) · [**Case study →**](https://abduljalilmemon.github.io/work/agentmeter/)
 
 </details>
 
