@@ -160,7 +160,7 @@ A voice agent for customer support that answers from a knowledge base and books,
 </details>
 
 <details>
-<summary><b>🍕 Quittie: Split the bill, stay quitt</b></summary>
+<summary><b>💶 Quittie: Split the bill. Stay quitt.</b></summary>
 <br>
 
 A group expense splitter for Germany: add who paid what, and Quittie tells everyone how much to pay, and to whom. Pay back by scanning a bank **GiroCode** or with PayPal.me. A student project at BTU with a team of three; I own the **backend, money logic, payments and hosting**.
@@ -171,6 +171,7 @@ A group expense splitter for Germany: add who paid what, and Quittie tells every
 - 🧾 Receipt scanning with the **Claude API** fills in an expense from a photo, with per-user and global daily limits to cap the AI cost
 - 🔐 Supabase Auth tokens checked by the backend · groups and invite links · settlements · account deletion · Sentry without personal data
 - 🌍 Runs at **€0** on free plans: FastAPI on Render and PostgreSQL on Neon, both in Frankfurt; Next.js web app on Vercel
+- 🚧 The API does all of the above; the web app is still catching up and shows demo data for now
 
 `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Supabase` `Next.js` `Claude API` `GitHub Actions`
 &nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/quittie) · [**Web app →**](https://quittie.vercel.app)
@@ -204,21 +205,6 @@ A clinician-led virtual care platform with branching symptom questionnaires, a b
 
 `React 19` `TypeScript` `Vite` `Tailwind CSS` `React Router`
 &nbsp;·&nbsp; [**Curbside-Tech →**](https://github.com/Curbside-Tech)
-
-</details>
-
-<details>
-<summary><b>💶 Quittie: Split the bill. Stay quitt.</b></summary>
-<br>
-
-An expense-splitting app for groups, built with two teammates at BTU Cottbus. I work on the backend, money logic, payments and hosting.
-
-- 🧮 Finds the fewest payments that settle a group
-- 💶 Works in whole cents, so balances always add up to exactly 0
-- 📱 Payback by bank QR code (GiroCode) or PayPal.me in the API; the web app is still catching up
-
-`FastAPI` `PostgreSQL` `SQLAlchemy` `Next.js` `TypeScript` `Supabase`
-&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/quittie)
 
 </details>
 
