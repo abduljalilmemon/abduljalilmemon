@@ -171,10 +171,10 @@ A group expense splitter for Germany: add who paid what, and Quittie tells every
 - 🧾 Receipt scanning with the **Claude API** fills in an expense from a photo, with per-user and global daily limits to cap the AI cost
 - 🔐 Supabase Auth tokens checked by the backend · groups and invite links · settlements · account deletion · Sentry without personal data
 - 🌍 Runs at **€0** on free plans: FastAPI on Render and PostgreSQL on Neon, both in Frankfurt; Next.js web app on Vercel
-- 🚧 The API does all of the above; the web app is still catching up and shows demo data for now
+- 🚀 The web app runs on the real API since 25 Dec 2026; a private beta for 20 friends is planned for 31 Jan 2027
 
 `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Supabase` `Next.js` `Claude API` `GitHub Actions`
-&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/quittie) · [**Web app →**](https://quittie.vercel.app)
+&nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/quittie) · [**Web app →**](https://quittie.vercel.app) · [**Case study →**](https://abduljalilmemon.github.io/work/quittie/)
 
 </details>
 
