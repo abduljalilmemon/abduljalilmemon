@@ -114,7 +114,7 @@ flowchart LR
 - 🧾 A call cut off by a crash is still charged its worst-case cost, and costs that can't be saved while Redis is down are kept on disk across restarts
 - 💲 Ships with prices for 24 OpenAI and 7 Gemini models, checked against their price pages
 - 🚀 **v0.1.0 released** (MIT) with a Docker image, healthchecks and a guide to running it on a server behind HTTPS (Caddy + Let's Encrypt)
-- ✅ Tested against a fake model, no real API calls
+- ✅ 872 tests, run against a fake model, no real API calls
 
 `Python` `FastAPI` `Redis` `Lua` `tiktoken` `Prometheus` `Docker` `LangGraph`
 &nbsp;·&nbsp; [**Repo →**](https://github.com/abduljalilmemon/agentmeter) · [**Release →**](https://github.com/abduljalilmemon/agentmeter/releases/tag/v0.1.0) · [**Case study →**](https://abduljalilmemon.github.io/work/agentmeter/)
