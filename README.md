@@ -193,7 +193,7 @@ One phone runs the night: it says whose turn it is, records the scores and keeps
 - ✅ CI runs lint, typecheck, tests, the build, database tests and browser smoke tests of every page on each pull request
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Realtime` `PWA` `Playwright`
-&nbsp;·&nbsp; [**Repo →**](https://github.com/AbuBakerAttique/Gamer-Track)
+&nbsp;·&nbsp; [**Repo →**](https://github.com/AbuBakerAttique/Gamer-Track) · [**Case study →**](https://abduljalilmemon.github.io/work/gamenight/)
 
 </details>
 
