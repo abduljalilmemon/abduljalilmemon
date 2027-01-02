@@ -190,6 +190,7 @@ One phone runs the night: it says whose turn it is, records the scores and keeps
 - 📶 Results entered **offline** wait on the phone and are sent once it is back online
 - 📺 **TV mode** for the big screen, random and round-robin turns, and live updates on private realtime channels that only group members receive
 - 🖼️ Share cards drawn by the server from real results
+- 🏆 **Year in review** for each group: awards, the rivalry of the year, everyone's year, and one share card for the group chat
 - ✅ CI runs lint, typecheck, tests, the build, database tests and browser smoke tests of every page on each pull request
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Realtime` `PWA` `Playwright`
